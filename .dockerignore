@@ -1,0 +1,8 @@
+.git
+.gitignore
+*.md
+!services/sandbox/SYSTEM_PROMPT.md
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
